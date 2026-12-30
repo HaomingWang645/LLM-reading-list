@@ -573,6 +573,7 @@ categories:
               - { year: 2025, title: "SAPO", note: "Another point in the clipping-variant space.", grade: "C", url: "https://arxiv.org/abs/2511.20347" }
               - { year: 2026, title: "MaxRL", note: "A pass@k objective; places RL and MLE on one continuum.", grade: "B+", url: "https://arxiv.org/abs/2602.02710" }
               - { year: 2026, title: "DPPO", note: "An explicit TV/KL trust region instead of the ratio clip.", grade: "B+", url: "https://arxiv.org/abs/2602.04879" }
+              - { year: 2026, title: "TailRL", note: "MaxRL for continuous rewards; a 1/k mix of Best-of-k gradients targets the upper tail.", grade: "B", url: "https://arxiv.org/abs/2609.02987" }
 
           - heading: "Scaling laws and recipes"
             notes:
